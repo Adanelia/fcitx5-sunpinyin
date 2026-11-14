@@ -1,0 +1,7 @@
+[InputMethod]
+Name=Sunpinyin
+Icon=fcitx-sunpinyin
+Label=拼
+LangCode=zh_CN
+Addon=sunpinyin
+Configurable=True

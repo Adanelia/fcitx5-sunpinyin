@@ -1,0 +1,16 @@
+fcitx5-sunpinyin install instructions
+=====================================
+
+To compile and install, go in the source directory and type:
+mkdir build; cd build
+cmake ..
+(If you want to install in a different path, use instead:
+cmake .. -DCMAKE_INSTALL_PREFIX=/install/path)
+make
+
+To install, become root if required:
+
+make install
+
+Once installed, restart fcitx5 and enable Sunpinyin in the input method
+configuration.

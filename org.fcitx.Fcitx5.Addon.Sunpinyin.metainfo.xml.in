@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component type="addon">
+  <id>org.fcitx.Fcitx5.Addon.Sunpinyin</id>
+  <extends>org.fcitx.Fcitx5</extends>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-2.0-or-later</project_license>
+  <name>Sunpinyin for Fcitx 5</name>
+  <summary>Sunpinyin input method</summary>
+  <developer id="org.fcitx-im">
+      <name>The Fcitx Team</name>
+  </developer>
+  <url type="homepage">https://fcitx-im.org</url>
+  <project_group>Fcitx</project_group>
+  <releases>
+    <release version="5.1.13" date="2026-11-15"/>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>
