@@ -69,6 +69,10 @@ msgstr ""
 msgid "Fuzzy Inner Segmentation"
 msgstr ""
 
+#: src/eim.h:57
+msgid "Simpler Initials (z/c/s -> zh/ch/sh)"
+msgstr ""
+
 #: src/fcitx-sunpinyin.desc:32 src/fcitx-sunpinyin.desc:42
 msgid "1"
 msgstr ""

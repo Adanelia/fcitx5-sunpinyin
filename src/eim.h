@@ -52,6 +52,9 @@ FCITX_CONFIGURATION(
                                    _("Fuzzy Segmentation"), true};
     Option<bool> fuzzyInnerSegmentation{this, "FuzzyInnerSegmentation",
                                         _("Fuzzy Inner Segmentation"), false};
+    Option<bool> enableSimplerInitials{
+        this, "EnableSimplerInitials",
+        _("Simpler Initials (z/c/s -> zh/ch/sh)"), true};
     Option<int, IntConstrain> maxBest{
         this, "MaxBest", _("Number of sentence that sunpinyin guess"), 1,
         IntConstrain(1, 3)};

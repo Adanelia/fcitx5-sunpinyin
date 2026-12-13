@@ -166,6 +166,10 @@ msgstr "全拼"
 msgid "Shuangpin Scheme in Sunpinyin"
 msgstr "Sunpinyin 的雙拼機制"
 
+#: src/eim.h:57
+msgid "Simpler Initials (z/c/s -> zh/ch/sh)"
+msgstr "聲母簡寫（z/c/s -> zh/ch/sh）"
+
 #: src/eim.cpp:434 src/fcitx-sunpinyin.conf.in:3 src/sunpinyin.conf.in:3
 #: src/fcitx-sunpinyin.desc:1 src/fcitx-sunpinyin.desc:6
 #: src/fcitx-sunpinyin.desc:18 src/fcitx-sunpinyin.desc:23

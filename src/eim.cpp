@@ -178,16 +178,23 @@ void SunpinyinEngine::applyGlobalConfig() {
     auto &quanpin = AQuanpinSchemePolicy::instance();
     auto &shuangpin = AShuangpinSchemePolicy::instance();
 
+    const bool fuzzyEnabled = !fuzzy.empty();
+    const bool simplerEnabled = *config_.enableSimplerInitials;
+
     quanpin.clearFuzzyPinyinPairs();
     shuangpin.clearFuzzyPinyinPairs();
-    if (!fuzzy.empty()) {
-        quanpin.setFuzzyForwarding(true);
+
+    quanpin.setFuzzyForwarding(fuzzyEnabled, simplerEnabled);
+    shuangpin.setFuzzyForwarding(fuzzyEnabled, simplerEnabled);
+
+    if (simplerEnabled) {
+        const string_pairs simpler{{"z", "zh"}, {"c", "ch"}, {"s", "sh"}};
+        quanpin.setFuzzyPinyinPairs(simpler, false);
+        shuangpin.setFuzzyPinyinPairs(simpler, false);
+    }
+    if (fuzzyEnabled) {
         quanpin.setFuzzyPinyinPairs(fuzzy);
-        shuangpin.setFuzzyForwarding(true);
         shuangpin.setFuzzyPinyinPairs(fuzzy);
-    } else {
-        quanpin.setFuzzyForwarding(false);
-        shuangpin.setFuzzyForwarding(false);
     }
 
     string_pairs correction;

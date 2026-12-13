@@ -163,6 +163,10 @@ msgstr "QuanPin"
 msgid "Shuangpin Scheme in Sunpinyin"
 msgstr "Shuangpin-skema i Sunpinyin"
 
+#: src/eim.h:57
+msgid "Simpler Initials (z/c/s -> zh/ch/sh)"
+msgstr "Forenklede initialer (z/c/s -> zh/ch/sh)"
+
 #: src/eim.cpp:434 src/fcitx-sunpinyin.conf.in:3 src/sunpinyin.conf.in:3
 #: src/fcitx-sunpinyin.desc:1 src/fcitx-sunpinyin.desc:6
 #: src/fcitx-sunpinyin.desc:18 src/fcitx-sunpinyin.desc:23

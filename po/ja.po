@@ -165,6 +165,10 @@ msgstr "QuanPin"
 msgid "Shuangpin Scheme in Sunpinyin"
 msgstr "Sunpinyin での Shuangpin スキーマー"
 
+#: src/eim.h:57
+msgid "Simpler Initials (z/c/s -> zh/ch/sh)"
+msgstr "簡略化された声母 (z/c/s -> zh/ch/sh)"
+
 #: src/eim.cpp:434 src/fcitx-sunpinyin.conf.in:3 src/sunpinyin.conf.in:3
 #: src/fcitx-sunpinyin.desc:1 src/fcitx-sunpinyin.desc:6
 #: src/fcitx-sunpinyin.desc:18 src/fcitx-sunpinyin.desc:23
