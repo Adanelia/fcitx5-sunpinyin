@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.16)
-project(fcitx5-sunpinyin VERSION 5.1.13)
+project(fcitx5-sunpinyin VERSION 5.1.14)
 
 set(REQUIRED_FCITX_VERSION 5.1.13)
 
